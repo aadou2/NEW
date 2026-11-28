@@ -406,7 +406,7 @@ st.markdown(f"""
   <p style="margin-top:15px;margin-bottom:0"><a href="https://cookcountyhealth.org/locations/john-h-stroger-jr-hospital-of-cook-county/" target="_blank" rel="noopener noreferrer">Cook County Health — Stroger Hospital</a></p>
 </section>
 """, unsafe_allow_html=True)
-t1,t2,t3,t4,t6,t5=st.tabs(['🗺️ Overview & Map','📊 Socioeconomic Factors','🏥 Trauma Center Access','🏘️ Community Area Comparison','💵 Economic Impact','📚 Glossary & Resources'])
+t1,t2,t3,t4,t6,t5=st.tabs(['Overview & Map','Socioeconomic Factors','Trauma Center Access','Community Area Comparison','Economic Impact','Glossary & Resources'])
 
 row=current[current.ca_name==area].iloc[0] if area!='All Chicago Community Areas' else None
 selected=current if row is None else current[current.ca_name==area]
